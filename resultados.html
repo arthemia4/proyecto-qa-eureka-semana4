@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Informe Semana 4 · QA Automatizador</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .page-header {
+      background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+      color: white;
+      padding: 3rem 0;
+    }
+    .result-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: none;
+    }
+    .result-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(13, 110, 253, 0.15);
+    }
+    .status-badge {
+      font-size: 0.8rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+    }
+    .console-output {
+      background: #f8f9fa;
+      border-left: 4px solid var(--bs-primary);
+      border-radius: 0.5rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+    }
+    .project-header {
+      background: rgba(13, 110, 253, 0.1);
+      border-radius: 10px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-semibold" href="index.html">Informe Semana 4</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="resultados.html">Resultados Selenium</a></li>
+        <li class="nav-item"><a class="nav-link" href="conclusiones.html">Conclusiones</a></li>
+        <li class="nav-item"><a class="nav-link" href="recomendaciones.html">Recomendaciones</a></li>
+        <li class="nav-item"><a class="nav-link" href="bibliografia.html">Bibliografía</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+<!-- Page Header -->
+<section class="page-header">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <h1 class="h2 fw-bold mb-2">
+          <i class="bi bi-bar-chart-fill me-3"></i>Resultados Selenium
+        </h1>
+        <p class="lead opacity-75 mb-0">
+          Resultados detallados de la ejecución de pruebas automatizadas
+        </p>
+      </div>
+      <div class="col-lg-4 text-end">
+        <div class="d-flex align-items-center justify-content-end gap-3">
+          <div class="text-center">
+            <div class="h4 mb-0 text-success">2/2</div>
+            <small class="opacity-75">Completados</small>
+          </div>
+          <div class="text-center">
+            <div class="h4 mb-0">5</div>
+            <small class="opacity-75">Enlaces totales</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container py-5">
+
+<div class="mb-5">
+  <div class="project-header">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <span class="status-badge bg-success text-white">
+          <i class="bi bi-check-circle me-1"></i>Completado
+        </span>
+        <div>
+          <h5 class="mb-1">
+            <i class="bi bi-laptop me-2 text-primary"></i>Frontend: EurekaApp
+          </h5>
+          <small class="text-muted">
+            <i class="bi bi-globe me-1"></i>localhost:8080
+          </small>
+        </div>
+      </div>
+      <div class="text-end">
+        <small class="text-muted">Proyecto 1</small>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card result-card shadow-sm">
+    <div class="card-body">
+      <div class="d-flex align-items-center gap-2 mb-3">
+        <i class="bi bi-terminal text-primary"></i>
+        <h6 class="mb-0 text-muted">Salida de consola</h6>
+      </div>
+      <div class="console-output p-3">
+        <pre class="mb-0"><code>==> Abriendo: http://localhost:8080/home
+Título del sitio: EurekaApp
+Cantidad de etiquetas H1: 1
+H1[0]: Sistema de Microservicios
+Cantidad de enlaces encontrados: 6
+Primeros 5 href:
+ - http://localhost:8080/home
+ - http://localhost:8080/list
+ - http://localhost:8080/about
+ - http://localhost:8080/home
+ - http://localhost:8080/list</code></pre>
+      </div>
+      <div class="mt-3 pt-3 border-top">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <small class="text-muted">
+              <i class="bi bi-play-circle me-1"></i>
+              Ejecución Maven: <code>mvn -q -DbaseUrl="http://localhost:8080/home" test</code>
+            </small>
+          </div>
+          <div class="col-md-4 text-end">
+            <span class="badge bg-primary-subtle text-primary">
+              <i class="bi bi-check me-1"></i>Exitoso
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mb-5">
+  <div class="project-header">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <span class="status-badge bg-success text-white">
+          <i class="bi bi-check-circle me-1"></i>Completado
+        </span>
+        <div>
+          <h5 class="mb-1">
+            <i class="bi bi-laptop me-2 text-primary"></i>Frontend: EkProjectUi
+          </h5>
+          <small class="text-muted">
+            <i class="bi bi-globe me-1"></i>localhost:4200
+          </small>
+        </div>
+      </div>
+      <div class="text-end">
+        <small class="text-muted">Proyecto 2</small>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card result-card shadow-sm">
+    <div class="card-body">
+      <div class="d-flex align-items-center gap-2 mb-3">
+        <i class="bi bi-terminal text-primary"></i>
+        <h6 class="mb-0 text-muted">Salida de consola</h6>
+      </div>
+      <div class="console-output p-3">
+        <pre class="mb-0"><code>==> Abriendo: http://localhost:4200/
+Título del sitio: EkProjectUi
+Cantidad de etiquetas H1: 1
+H1[0]: Encuentra el Talento que Necesitas
+Cantidad de enlaces encontrados: 4
+Primeros 5 href:
+ - http://localhost:4200/
+ - http://localhost:4200/inicio
+ - http://localhost:4200/candidatos
+ - http://localhost:4200/nosotros</code></pre>
+      </div>
+      <div class="mt-3 pt-3 border-top">
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <small class="text-muted">
+              <i class="bi bi-play-circle me-1"></i>
+              Ejecución Maven: <code>mvn -q -DbaseUrl="http://localhost:4200/" test</code>
+            </small>
+          </div>
+          <div class="col-md-4 text-end">
+            <span class="badge bg-primary-subtle text-primary">
+              <i class="bi bi-check me-1"></i>Exitoso
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div></main>
+<footer class="border-top py-4 small text-muted">
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>Informe QA Automatizador · Semana 4</span>
+    <span>© 2025</span>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body></html>
